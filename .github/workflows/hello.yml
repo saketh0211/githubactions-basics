@@ -1,17 +1,15 @@
-#Workflow hence it should no indentaon required for naming wi=orkflow
+#Workflow hence it should no indentaon required for naming workflow
 name: Hello
 
 # on tells when workflow should run (give indentation by tab)
 on:
   workflow_dispatch: 
 
-
 #jobs
 # Should be inside the workflow
 #job tells what workflow should do, there can be one or more jobs, hence we write jobs
 #job is object no need indentation
-
- jobs:
+jobs:
   #1st job (give indentation)
    say-hello:
     # creates ephermal container(for short time it creates the container then deletes it for testing purpose only) with ubuntu running
